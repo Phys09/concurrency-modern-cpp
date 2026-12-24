@@ -4,6 +4,7 @@ project("multithreading" VERSION 1.0.0 DESCRIPTION "Practice multithreading and 
 set(CMAKE_EXPORT_COMPILE_COMMANDS)
 
 add_subdirectory(atomicflag)
-add_subdirectory(spinlock)
+add_subdirectory(atomics)
 add_subdirectory(mutex)
+add_subdirectory(spinlock)
 add_subdirectory(thread-synchronization-atomic-flag)
