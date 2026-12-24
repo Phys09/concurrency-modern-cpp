@@ -1,0 +1,2 @@
+add_executable(threadsyncatomicflag threadsyncatomicflag.cpp)
+target_compile_features(threadsyncatomicflag PUBLIC cxx_std_26)
